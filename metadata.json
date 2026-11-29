@@ -1,0 +1,6 @@
+{
+  "name": "LIC India Executive Advisory Portal — DO Sarthak Patil",
+  "description": "Official LIC Agency & Direct Advisory Portal by Senior Development Officer Sarthak Patil (DO Code 417088, Branch 961, Nashik). Explore Sovereign-guaranteed LIC plans, interactive child milestone planning, smart actuarial premium calculator, and fast-track claim support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
